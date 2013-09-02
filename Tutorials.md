@@ -11,3 +11,7 @@ All information concerning JMetadata functionality
 * Adding same information to several files
 
 [![Adding same information to several files](http://farm4.staticflickr.com/3696/9653382675_0a0323b9f5.jpg)](http://www.youtube.com/watch?v=MWrs_6WQH3Q)
+
+* Adding same information to several files
+
+[![Adding same information to several files](http://farm4.staticflickr.com/3696/9653382675_0a0323b9f5.jpg)](http://www.youtube.com/watch?v=MWrs_6WQH3Q)
