@@ -4,9 +4,9 @@ Toda la información referente a la funcionalidad de JMetadata
 
 [![Funcionalidad principal](http://farm6.staticflickr.com/5528/9656464534_00eba54d82.jpg)](http://www.youtube.com/watch?v=vj70yQh3g30)
 
-* Adding cover art using drag & drop
+* Agregar cover art a tus archivos arrastrando y soltando una imagen.
 
-[![Adding cover art using drag & drop](http://farm6.staticflickr.com/5461/9653295759_b9069c06b7.jpg)](http://www.youtube.com/watch?v=8MbS4Ksh_Dc)
+[![Adding cover art using drag & drop](http://farm6.staticflickr.com/5461/9653295759_b9069c06b7.jpg)](http://www.youtube.com/watch?v=VqIbRTKtgLA)
 
 * Adding same information to several files
 
