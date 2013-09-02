@@ -12,9 +12,9 @@ Toda la información referente a la funcionalidad de JMetadata
 
 [![Adding same information to several files](http://farm4.staticflickr.com/3696/9653382675_0a0323b9f5.jpg)](http://www.youtube.com/watch?v=nz0T3Tr3V18)
 
-* Exporting metadata to a directory
+* Exportar Metadata
 
-[![Exporting metadata to a directory](http://farm4.staticflickr.com/3798/9653472877_a3613fc648.jpg)](http://www.youtube.com/watch?v=CJG5EjbneC0)
+[![Exporting metadata to a directory](http://farm4.staticflickr.com/3798/9653472877_a3613fc648.jpg)](http://www.youtube.com/watch?v=xIZ5wRkS7Z8)
 
 * Complete basic information an album needs in automatically way
 
