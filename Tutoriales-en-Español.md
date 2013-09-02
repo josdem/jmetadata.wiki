@@ -4,13 +4,13 @@ Toda la información referente a la funcionalidad de JMetadata
 
 [![Funcionalidad principal](http://farm6.staticflickr.com/5528/9656464534_00eba54d82.jpg)](http://www.youtube.com/watch?v=vj70yQh3g30)
 
-* Agregar cover art a tus archivos arrastrando y soltando una imagen.
+* Agregar cover art a tus archivos arrastrando y soltando una imagen
 
 [![Adding cover art using drag & drop](http://farm6.staticflickr.com/5461/9653295759_b9069c06b7.jpg)](http://www.youtube.com/watch?v=VqIbRTKtgLA)
 
-* Adding same information to several files
+* Agregar información a un Album
 
-[![Adding same information to several files](http://farm4.staticflickr.com/3696/9653382675_0a0323b9f5.jpg)](http://www.youtube.com/watch?v=MWrs_6WQH3Q)
+[![Adding same information to several files](http://farm4.staticflickr.com/3696/9653382675_0a0323b9f5.jpg)](http://www.youtube.com/watch?v=nz0T3Tr3V18)
 
 * Exporting metadata to a directory
 
