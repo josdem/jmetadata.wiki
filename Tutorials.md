@@ -15,3 +15,7 @@ All information concerning JMetadata functionality
 * Exporting metadata to a directory
 
 [![Exporting metadata to a directory](http://farm4.staticflickr.com/3798/9653472877_a3613fc648.jpg)](http://www.youtube.com/watch?v=CJG5EjbneC0)
+
+* Complete basic information an album needs in automatically way
+
+[![Complete basic information an album needs in automatically way](http://farm3.staticflickr.com/2865/9656739516_0250cc2b2d.jpg)](http://www.youtube.com/watch?v=6isUjfupz4s)
