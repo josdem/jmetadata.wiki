@@ -2,4 +2,4 @@ All information concerning JMetadata functionality
 
 * Main functionality 
 
-[![Main Functionality](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](http://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
+[![Main Functionality](http://farm6.staticflickr.com/5528/9656464534_00eba54d82.jpg)](http://www.youtube.com/watch?v=p787VIw1Vz4)
