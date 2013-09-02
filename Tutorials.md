@@ -12,6 +12,6 @@ All information concerning JMetadata functionality
 
 [![Adding same information to several files](http://farm4.staticflickr.com/3696/9653382675_0a0323b9f5.jpg)](http://www.youtube.com/watch?v=MWrs_6WQH3Q)
 
-* Adding same information to several files
+* Exporting metadata to a directory
 
-[![Adding same information to several files](http://farm4.staticflickr.com/3696/9653382675_0a0323b9f5.jpg)](http://www.youtube.com/watch?v=MWrs_6WQH3Q)
+[![Exporting metadata to a directory](http://farm4.staticflickr.com/3798/9653472877_a3613fc648.jpg)](http://www.youtube.com/watch?v=CJG5EjbneC0)
