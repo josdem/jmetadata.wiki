@@ -1,4 +1,4 @@
-Here you can find all information regarding how configure JAudioScrobbler code in your environment.
+Here you can find all information regarding how configure JMetadata code in your environment.
 
 ###  Introduction
 
