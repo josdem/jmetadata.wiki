@@ -2,7 +2,7 @@ Here you can find ALL information regarding how configure JAudioScrobbler code i
 
 ###  Introduction
 
-Usually it's not enough only download the source code and running, so this section was created by supporting ALL issues regarding running JMetadata from eclipse IDE as application and as a Unit or Integration testing.
+Usually it's not enough only download the source code and running, so this section was created by supporting all issues regarding running JMetadata from eclipse IDE as application and as a Unit or Integration testing.
 
 ### Developers
 
