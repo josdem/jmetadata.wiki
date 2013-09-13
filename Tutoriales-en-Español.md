@@ -19,3 +19,8 @@ Toda la información referente a la funcionalidad de JMetadata
 * Completar automáticamente información para un album
 
 [![Complete basic information an album needs in automatically way](http://farm3.staticflickr.com/2865/9656739516_0250cc2b2d.jpg)](http://www.youtube.com/watch?v=trcguWkgTVo)
+
+* Enviar scrobblings a tu cuenta LastFM
+
+[![Sending scrobblings to your LastFM account]
+(http://farm8.staticflickr.com/7287/9737384496_f0cebdf70a.jpg)](http://www.youtube.com/watch?v=4g74FQH7di8)
