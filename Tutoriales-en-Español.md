@@ -23,4 +23,4 @@ Toda la información referente a la funcionalidad de JMetadata
 * Enviar scrobblings a tu cuenta LastFM
 
 [![Sending scrobblings to your LastFM account]
-(http://farm8.staticflickr.com/7287/9737384496_f0cebdf70a.jpg)](http://www.youtube.com/watch?v=trcguWkgTVo)
+(http://farm8.staticflickr.com/7287/9737384496_f0cebdf70a.jpg)](http://www.youtube.com/watch?v=n5IViEmmKUA)
