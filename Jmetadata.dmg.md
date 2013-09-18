@@ -1,4 +1,4 @@
-File: [JMetadata.dmg ](http://162.209.56.86:5080/jmetadata-downloader/rest/installer/getMac)
+File: [JMetadata.dmg ](http://162.209.56.86:5080/jmetadata-downloader/rest/installer/getMac) 18.8 MB
 
 Instructions
 
