@@ -2,6 +2,7 @@ File: [JMetadata.dmg ](http://162.209.56.86:5080/jmetadata-downloader/rest/insta
 
 Instructions
 
-1. Double click on Installer
-2. Drag & Drop JMetadata Application to the Applications folder
-3. You should find JMetadata now in your Applications collection
+1. Download the installer
+2. Double click on Installer
+3. Drag & Drop JMetadata Application to the Applications folder
+4. You should find JMetadata now in your Applications collection
