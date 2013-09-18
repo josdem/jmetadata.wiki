@@ -1,4 +1,4 @@
-File: [JMetadata.deb](http://162.209.56.86:5080/jmetadata-downloader/rest/installer/getUbuntu)
+File: [JMetadata.deb](http://162.209.56.86:5080/jmetadata-downloader/rest/installer/getUbuntu)  7.0 MB
 
 Instructions:
 
