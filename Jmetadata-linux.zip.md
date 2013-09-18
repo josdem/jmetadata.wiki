@@ -1,4 +1,4 @@
-File: [JMetadata-Linux.zip](http://162.209.56.86:5080/jmetadata-downloader/rest/installer/getLinux)
+File: [JMetadata-Linux.zip](http://162.209.56.86:5080/jmetadata-downloader/rest/installer/getLinux)   7.7 MB
 
 Instructions:
 
