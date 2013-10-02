@@ -16,3 +16,5 @@ export JAVA_HOME=/opt/jdk1.7.0_11;
 export PATH=$PATH:$JAVA_HOME/bin;
 
 Another option is open a terminal and type JMetadata
+
+MD5: 75f2ac480e17cc8ab9361b21386fcd55
