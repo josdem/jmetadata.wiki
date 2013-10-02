@@ -6,3 +6,5 @@ Instructions:
 2. Set $JAVA_HOME/bin in your path system environment
 3. chmod 755 JMetadata.sh
 4. ./JMetadata.sh
+
+MD5: d9ce9e281e2590bc4a1bb22cb8feb588
