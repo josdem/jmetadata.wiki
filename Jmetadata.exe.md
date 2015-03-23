@@ -1,4 +1,4 @@
-File: [JMetadata.exe](http://162.209.56.86:5080/jmetadata-downloader/rest/installer/getWindows)   7.5 MB
+File: [JMetadata.exe](http://josdem.io:8081/jmetadata-download-stats/downloader/downloadWindowsVersion)   7.5 MB
 
 Instructions:
 
