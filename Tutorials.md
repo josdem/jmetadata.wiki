@@ -18,8 +18,7 @@ All information concerning JMetadata functionality
 
 * Complete basic information an album needs in automatically way
 
-[![Complete information an album needs in an automate way](http://farm3.staticflickr.com/2865/9656739516_0250cc2b2d.jpg)]
-(http://www.youtube.com/watch?v=6isUjfupz4s)
+[![Complete information an album needs in an automate way](http://farm3.staticflickr.com/2865/9656739516_0250cc2b2d.jpg)](http://www.youtube.com/watch?v=6isUjfupz4s)
 
 * Sending scrobblings to your LastFM account
 
