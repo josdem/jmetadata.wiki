@@ -1,4 +1,4 @@
-File: [JMetadata.deb](http://josdem.io:8081/jmetadata-download-stats/downloader/downloadUbuntuVersion)  7.0 MB
+File: [JMetadata.deb](https://mega.nz/#!FEh3UY5Z!pOqQyDm7poFuWeqbYOPTKnpRySMtj3YbaWz27F6sa7A)  7.0 MB
 
 Instructions:
 
