@@ -1,4 +1,4 @@
-File: [JMetadata-Linux.zip](http://josdem.io:8081/jmetadata-download-stats/downloader/downloadLinuxVersion)   7.7 MB
+File: [JMetadata-Linux.zip](https://mega.nz/#!RdRhQCwZ!G3zqJJwk2z4ueq1ToZo7fcP8wVsZ08uXew9mdNUHWjk)   7.7 MB
 
 Instructions:
 
