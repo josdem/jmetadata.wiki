@@ -1,4 +1,4 @@
-File: [JMetadata.dmg ](http://josdem.io:8081/jmetadata-download-stats/downloader/downloadMacVersion) 18.8 MB
+File: [JMetadata.dmg ](https://mega.nz/#!EFRxAIiY!4vE9TET6lZZ8QzRy1we0jhj4kQok62RwQB5IoTZyBNk) 18.8 MB
 
 Instructions:
 
