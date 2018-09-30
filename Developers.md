@@ -2,7 +2,7 @@ Here you can find all information regarding how configure JMetadata code in your
 
 ###  Introduction
 
-Usually it's not enough only download the source code and running, so this section was created by supporting all issues regarding running JMetadata from eclipse IDE as application and as a Unit or Integration testing.
+Usually it’s not enough only download the source code and “running the code”, so this section was created by supporting all issues regarding running JMetadata from eclipse IDE as application and as a Unit or Integration testing, you also are welcome to do it by command line and vim editor :)
 
 ### Developers
 
@@ -13,21 +13,41 @@ Usually it's not enough only download the source code and running, so this secti
 
 ### Details
 
-In order to set up you environment I recommend you
+In order to set up you environment I recommend you to install the following tools, if you are using Eclipse:
 
-* Eclipse
   * Maven plugin
   * EMMA plugin
   * SVN plugin
-* Install Musicbrainz and LastFM third party jar's manually in your .m2 repository
 
-mvn install:install-file -Dfile="path-to-file" -DgroupId=de.umass.lastfm -DartifactId=lastfm_bindings -Dversion=0.1.0 -Dpackaging=jar
+For Eclipse and Command Line:
 
-mvn install:install-file -Dfile="path-to-file" -DgroupId=com.skychief.javamusicbrainz -DartifactId=javamusicbrainz -Dversion=1.0 -Dpackaging=jar
+* Maven in your system environment path
+* Install Musicbrainz and LastFM third party jar's manually in your `.m2` repository
 
-Note: You should find the third party Jars in /lib folder in JMetadata source code.
+mvn install:install-file -Dfile=path-to-file -DgroupId=de.umass.lastfm -DartifactId=lastfm_bindings -Dversion=0.1.0 -Dpackaging=jar
 
-### Create Installers
+mvn install:install-file -Dfile=path-to-file -DgroupId=com.skychief.javamusicbrainz -DartifactId=javamusicbrainz -Dversion=1.0 -Dpackaging=jar
 
-* Maven in your system environment path is required http://maven.apache.org/download.html
-* From your command line: mvn -Dmaven.test.skip clean assembly:assembly
+Note: You should find the third party Jars in `lib` folder in JMetadata source code.
+
+### To run JMetadata
+
+Download code from repository:
+
+```bash
+git clone https://github.com/josdem/jmetadata.git
+```
+
+Execute this command where you downloaded the code:
+
+```bash
+mvn -Dmaven.test.skip clean assembly:assembly
+```
+
+Go to the `$JMETADATA_HOME/target/` directory and unzip the `JMetadata-bin.zip` file and execute
+
+```bash
+sh JMetadata.sh
+```
+
+*Note:* To create installers read the `INSTALL` file included.
