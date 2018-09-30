@@ -24,9 +24,13 @@ For Eclipse and Command Line:
 * Maven in your system environment path
 * Install Musicbrainz and LastFM third party jar's manually in your `.m2` repository
 
+```bash
 mvn install:install-file -Dfile=path-to-file -DgroupId=de.umass.lastfm -DartifactId=lastfm_bindings -Dversion=0.1.0 -Dpackaging=jar
+```
 
+```bash
 mvn install:install-file -Dfile=path-to-file -DgroupId=com.skychief.javamusicbrainz -DartifactId=javamusicbrainz -Dversion=1.0 -Dpackaging=jar
+```
 
 Note: You should find the third party Jars in `lib` folder in JMetadata source code.
 
