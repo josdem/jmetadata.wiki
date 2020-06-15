@@ -22,7 +22,7 @@ In order to set up you environment I recommend you to install the following tool
 For Eclipse and Command Line:
 
 * Maven in your system environment path
-* Install Musicbrainz and LastFM third party jar's manually in your `.m2` repository
+* Install Musicbrainz, LastFM and JMS third party jar's manually in your `.m2` repository
 
 ```bash
 mvn install:install-file -Dfile=path-to-file -DgroupId=de.umass.lastfm -DartifactId=lastfm_bindings -Dversion=0.1.0 -Dpackaging=jar
@@ -30,6 +30,10 @@ mvn install:install-file -Dfile=path-to-file -DgroupId=de.umass.lastfm -Dartifac
 
 ```bash
 mvn install:install-file -Dfile=path-to-file -DgroupId=com.skychief.javamusicbrainz -DartifactId=javamusicbrainz -Dversion=1.0 -Dpackaging=jar
+```
+
+```bash
+mvn install:install-file -Dfile=path-to-file -DgroupId=javax.jms -DartifactId=jms -Dversion=1.1 -Dpackaging=jar
 ```
 
 Note: You should find the third party Jars in `lib` folder in JMetadata source code.
