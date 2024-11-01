@@ -1,4 +1,4 @@
-File: [JMetadata-Linux.zip](https://mega.nz/#!RdRhQCwZ!G3zqJJwk2z4ueq1ToZo7fcP8wVsZ08uXew9mdNUHWjk)   7.7 MB
+File: [JMetadata-Linux.zip](https://mega.nz/#!RdRhQCwZ!G3zqJJwk2z4ueq1ToZo7fcP8wVsZ08uXew9mdNUHWjk)   7.5 MB
 
 Instructions:
 
@@ -7,4 +7,4 @@ Instructions:
 3. chmod 755 JMetadata.sh
 4. ./JMetadata.sh
 
-MD5: d9ce9e281e2590bc4a1bb22cb8feb588
+MD5: 1a498f5a876d47d5d40372a03dc52bb7
