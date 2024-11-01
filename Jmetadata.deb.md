@@ -1,4 +1,4 @@
-File: [JMetadata.deb](https://mega.nz/#!FEh3UY5Z!pOqQyDm7poFuWeqbYOPTKnpRySMtj3YbaWz27F6sa7A)  7.0 MB
+File: [JMetadata.deb](https://mega.nz/file/sIxUEBCZ#8u45tyyrw1OcKud0GJhaajWWqdTJo-5pMAUygCX5jPo)  6.6 MB
 
 Instructions:
 
@@ -6,15 +6,10 @@ Instructions:
 2. Go to Ubuntu Launcher and search for JMetadata.
 
 Troubleshooting:
+If is not opening from Ubuntu launcher try open a termial and type:
 
-Make sure to have $JAVA_HOME in your environment.
-If not you can set it up in /etc/profile
+```bash
+JMetadata
+```
 
-Example: 
-
-export JAVA_HOME=/opt/jdk1.7.0_11;
-export PATH=$PATH:$JAVA_HOME/bin;
-
-Another option is open a terminal and type JMetadata
-
-MD5: 75f2ac480e17cc8ab9361b21386fcd55
+MD5: f1878bc01603a73b9d1fd6143495f59f
