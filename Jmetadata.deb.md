@@ -5,11 +5,11 @@ Instructions:
 1. In a terminal: sudo dpkg -i JMetadata.deb
 2. Go to Ubuntu Launcher and search for JMetadata.
 
-Troubleshooting:
+**Troubleshooting:**
 
 Make sure to have $JAVA_HOME in your environment. If not you can set it up in /etc/profile
 
-**Example:**
+*Example:*
 
 ```bash
 export JAVA_HOME=/opt/21.0.2-open;
