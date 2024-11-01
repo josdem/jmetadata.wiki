@@ -1,4 +1,4 @@
-File: [JMetadata-Linux.zip](https://mega.nz/#!RdRhQCwZ!G3zqJJwk2z4ueq1ToZo7fcP8wVsZ08uXew9mdNUHWjk)   7.5 MB
+File: [JMetadata-Linux.zip](https://mega.nz/file/4VQ23Toa#EvNTTxbBUQzxdNDIFbkO8Yg51U81yicl8iBFbpvFUTE)   7.5 MB
 
 Instructions:
 
