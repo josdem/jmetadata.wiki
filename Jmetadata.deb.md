@@ -2,7 +2,7 @@ File: [JMetadata.deb](https://mega.nz/file/sIxUEBCZ#8u45tyyrw1OcKud0GJhaajWWqdTJ
 
 Instructions:
 
-1. In a terminal: sudo dpkg -i JMetadata.deb
+1. In a terminal: `sudo dpkg -i JMetadata.deb`
 2. Go to Ubuntu Launcher and search for JMetadata.
 
 Troubleshooting:
