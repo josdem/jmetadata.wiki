@@ -7,4 +7,4 @@ Instructions:
 3. chmod 755 JMetadata.sh
 4. ./JMetadata.sh
 
-MD5: 1a498f5a876d47d5d40372a03dc52bb7
+MD5: 98aa674a1a9e36ea2d043444a7bb841a
