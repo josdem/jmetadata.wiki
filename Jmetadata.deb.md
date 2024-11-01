@@ -6,6 +6,7 @@ Instructions:
 2. Go to Ubuntu Launcher and search for JMetadata.
 
 Troubleshooting:
+
 Make sure to have $JAVA_HOME in your environment. If not you can set it up in /etc/profile
 
 **Example:**
