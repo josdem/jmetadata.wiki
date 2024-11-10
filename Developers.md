@@ -11,17 +11,9 @@ Usually it’s not enough only download the source code and “running the code�
 * JMetadata is still work in progress so, there are some issues that I'm working on.
 * I was trying to reduce the number of bugs using JUnit and Integration test, but certainly there are some bugs detected, those are in the issues section, but feel free to add a new one.
 
-### Details
+### Setup
 
-In order to set up you environment I recommend you to install the following tools, if you are using Eclipse:
-
-  * Maven plugin
-  * EMMA plugin
-  * SVN plugin
-
-For Eclipse and Command Line:
-
-* Maven in your system environment path
+* Maven installed in your system environment path
 * Install Musicbrainz, LastFM and JMS third party jar's manually in your `.m2` repository
 
 ```bash
@@ -49,7 +41,7 @@ git clone https://github.com/josdem/jmetadata.git
 Execute this command where you downloaded the code:
 
 ```bash
-mvn -Dmaven.test.skip clean assembly:assembly
+mvn -Dmaven.test.skip clean package
 ```
 
 Go to the `$JMETADATA_HOME/target/` directory and unzip the `JMetadata-bin.zip` file and execute
@@ -58,4 +50,4 @@ Go to the `$JMETADATA_HOME/target/` directory and unzip the `JMetadata-bin.zip` 
 sh JMetadata.sh
 ```
 
-*Note:* To create installers read the `INSTALL` file included.
+*Note:* To create installers read the `INSTALLERS` file included.
