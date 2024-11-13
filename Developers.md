@@ -50,4 +50,9 @@ Go to the `$JMETADATA_HOME/target/` directory and unzip the `JMetadata-bin.zip` 
 sh JMetadata.sh
 ```
 
+To run tests:
+```bash
+mvn test
+```
+
 *Note:* To create installers read the `INSTALLERS` file included.
