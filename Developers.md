@@ -14,12 +14,12 @@ git clone https://github.com/josdem/jmetadata.git
 
 To run the project:
 ```bash
-mvn test
+./gradlew bootRun
 ```
 
 To run tests:
 ```bash
-mvn test
+./gradlew test
 ```
 
 Note: We will add assembly task to Gradle shortly
