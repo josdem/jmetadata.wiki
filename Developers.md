@@ -2,33 +2,7 @@ Here you can find all information regarding how configure JMetadata code in your
 
 ###  Introduction
 
-Usually it’s not enough only download the source code and “running the code”, so this section was created by supporting all issues regarding running JMetadata from eclipse IDE as application and as a Unit or Integration testing, you also are welcome to do it by command line and vim editor :)
-
-### Developers
-
-* Is my intention that you can take advantage from this code using it as a example resource.
-* I'll be honored if you would like to extend this code or do some advice.
-* JMetadata is still work in progress so, there are some issues that I'm working on.
-* I was trying to reduce the number of bugs using JUnit and Integration test, but certainly there are some bugs detected, those are in the issues section, but feel free to add a new one.
-
-### Setup
-
-* Maven installed in your system environment path
-* Install Musicbrainz, LastFM and JMS third party jar's manually in your `.m2` repository
-
-```bash
-mvn install:install-file -Dfile=path-to-file -DgroupId=de.umass.lastfm -DartifactId=lastfm_bindings -Dversion=0.1.0 -Dpackaging=jar
-```
-
-```bash
-mvn install:install-file -Dfile=path-to-file -DgroupId=com.skychief.javamusicbrainz -DartifactId=javamusicbrainz -Dversion=1.0 -Dpackaging=jar
-```
-
-```bash
-mvn install:install-file -Dfile=path-to-file -DgroupId=javax.jms -DartifactId=jms -Dversion=1.1 -Dpackaging=jar
-```
-
-Note: You should find the third party Jars in `lib` folder in JMetadata source code.
+Welcome developers, your contribution is appreciated!
 
 ### To run JMetadata
 
@@ -38,16 +12,9 @@ Download code from repository:
 git clone https://github.com/josdem/jmetadata.git
 ```
 
-Execute this command where you downloaded the code:
-
+To run the project:
 ```bash
-mvn -Dmaven.test.skip clean package
-```
-
-Go to the `$JMETADATA_HOME/target/` directory and unzip the `JMetadata-bin.zip` file and execute
-
-```bash
-sh JMetadata.sh
+mvn test
 ```
 
 To run tests:
@@ -55,4 +22,4 @@ To run tests:
 mvn test
 ```
 
-*Note:* To create installers read the `INSTALLERS` file included.
+Note: We will add assembly task to Gradle shortly
