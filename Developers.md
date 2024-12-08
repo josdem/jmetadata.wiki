@@ -22,4 +22,8 @@ To run tests:
 ./gradlew test
 ```
 
-Note: We will add assembly task to Gradle shortly
+To package:
+```bash
+./gradlew distZip
+```
+
