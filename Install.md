@@ -6,7 +6,7 @@ To run JMetadata in your local computer:
   - For Mac/Linux: `sh bin/jmetadata`
   - For Windows: `call bin/jmetadata.bat`
 
-*Where*
+*Where:*
 - `${version}` it the release version you want to run
 
 
