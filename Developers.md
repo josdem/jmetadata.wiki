@@ -22,6 +22,11 @@ To run tests:
 ./gradlew test
 ```
 
+#### To run coverage
+```bash
+./gradlew test jacocoTestReport
+```
+
 To package:
 ```bash
 ./gradlew distZip
